@@ -34,7 +34,7 @@
 ┌─────────────────────────────────────────────────────────────────────────┐
 │                     📍 EDGE (Vehicle HPC)                               │
 │  Zone 1: Powertrain │ Zone 2: Chassis │ Zone 3: ADAS │ Zone 4: Body    │
-│                     ML Inference (OpenVINO) + Real-time Diagnostics    │
+│                     ML Inference + Real-time Diagnostics    │
 └─────────────────────────────────────────────────────────────────────────┘
 ```
 
